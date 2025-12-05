@@ -1,0 +1,172 @@
+/*Ya se utilizó en un selector múltiple
+h2{
+	color: #FF0000;
+}
+*/
+/*Fantasia oscura*/
+section#fantasia>article{
+	background-color: #561f7a;
+	width: 75%;
+	border-style: solid;
+	border-width: 5px;
+	border-color: #6c48c0;
+}
+
+h2#T_fantasia{
+	color: #481868;
+}
+section#fantasia h3{
+	color: #310052;
+}
+
+section#fantasia div{
+	border-style: solid;
+	border-width: 3px;
+	border-color: #32006bb9;
+	background-color: #c898ffa1;
+}
+
+article.art_fant{
+	width: 75%;
+	border-style: solid;
+	border-width: 5px;
+	border-color: #6c48c0;
+}
+
+/*Superpoderes y accion*/
+section#accion>article{
+	background-color: #251f7a;
+	width: 75%;
+	border-style: solid;
+	border-width: 5px;
+	border-color: #4850c0;
+}
+
+h2#T_accion{
+	color: #203283;
+}
+section#accion h3{
+	color: #080052;
+}
+
+section#accion div{
+	border-style: solid;
+	border-width: 3px;
+	border-color: #10006bb9;
+	background-color: #98abffa1;
+}
+
+article.art_accion{
+	width: 75%;
+	border-style: solid;
+	border-width: 5px;
+	border-color: #5448c0;
+}
+
+/*Policiaca*/
+section#police>article{
+	background-color: #7a221f;
+	width: 75%;
+	border-style: solid;
+	border-width: 5px;
+	border-color: #c04848;
+}
+
+h2#T_police{
+	color: #832020;
+}
+section#police h3{
+	color: #520000;
+}
+
+section#police div{
+	border-style: solid;
+	border-width: 3px;
+	border-color: #6b0000b9;
+	background-color: #ffd1d1a1;
+}
+
+article.art_police{
+	width: 75%;
+	border-style: solid;
+	border-width: 5px;
+	border-color: #c04848;
+}
+
+/*En general*/
+
+h3#fav{
+	text-decoration: underline;
+}
+
+li video.trailer{
+	width: 70%;
+	height: 50%;
+	padding: 10px 20px 15px 20px;
+}
+
+img.imgPortada{
+	width: 150px;
+	height: 200px;
+}
+
+img.imgAutor{
+	width:  150px;
+	height: 150px;
+}
+/*
+article{
+	width: 75%;
+	border-style: solid;
+	border-width: 5px;
+	border-color: #000000;
+}
+
+.contTitulos, .contAutores{
+	border-style: solid;
+	border-width: 3px;
+	border-color: #9c9c9cb9;
+	background-color: #cacacaa1;
+}
+/*
+h1, h2, h3{
+	color: #1520b8;
+	/*NO USAR FONT-SIZE AQUÍ (selector múltiple) 
+	PORQUE SI NO ROMPE LA ESTRUCTURA
+}
+*/
+article>div{
+	padding-top: 10px;
+	padding-right: 20px;
+	padding-bottom: 0;
+	padding-left: 15px;
+	margin: 10px 20px 5px 30px;
+	/*width: 810px; hecho como valor absoluto (con constantes)*/
+	/*width: 90%;*/
+	width: auto;
+	max-width: 90%;
+	min-width: 20%;
+}
+/*
+article div{
+	border-style: solid;
+	border-width: 5px;
+	border-color: #ffffff;
+	background-color: #ffffff;
+}
+*/
+img.imgAutor+p{
+	color: rgb(109, 0, 51);
+}
+
+img{
+	width: 149px;
+	border-style: solid;
+	border-width: 2px;
+	border-color: rgb(0, 0, 0);
+}
+
+img.imgPj+p{
+	color: #2e0077;
+}
+
